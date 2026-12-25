@@ -1,25 +1,33 @@
-# Python environments and caches
+# Local data and generated analysis
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/
+/data/quality/
+# Publish only reviewed aggregate tables
+/outputs/*
+!/outputs/model_comparison.csv
+!/outputs/tuning_results.csv
+!/outputs/power_bi/
+/outputs/power_bi/*
+!/outputs/power_bi/model_metrics.csv
+!/outputs/power_bi/feature_importance_overall.csv
+!/outputs/power_bi/feature_importance_by_role.csv
+
+# Local models and reports
+*.joblib
+*.pbix
+*.pbit
+
+# Environments, local settings and caches
 .venv/
 venv/
+.env
+.env.*
+!.env.example
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-
-# Editor and operating system files
+.pytest_cache/
 .DS_Store
 .vscode/
-
-# Source and generated datasets
-data/raw/*
-data/processed/*
-data/quality/*
-
-# Generated analysis artifacts
-outputs/figures/*
-outputs/models/*
-outputs/power_bi/*
-outputs/*.csv
-outputs/*.joblib
-
-# Keep placeholder files if added to otherwise empty directories
-!.gitkeep
+.idea/

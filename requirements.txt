@@ -2,6 +2,7 @@ numpy
 pandas
 matplotlib
 seaborn
-scikit-learn
+scikit-learn>=1.2
 joblib
-jupyter
+jupyterlab
+ipykernel

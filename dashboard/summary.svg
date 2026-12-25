@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="title desc">
+<title id="title">Football performance | January to June 2025</title>
+<desc id="desc">Winning players averaged 7.18 points. The initial model's test MAE was 0.620 for goalkeepers and 0.185 for outfield players.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#173e33;font-size:18px}
+.label{font-size:14px;font-weight:bold;letter-spacing:1.6px}
+.num{font-size:33px;font-weight:bold}
+.head{font-size:21px;font-weight:bold}
+.small{font-size:15px;fill:#536c63}
+</style>
+<rect width="1000" height="430" rx="16" fill="#f1f5ef"/>
+<path d="M16 0H984Q1000 0 1000 16V68H0V16Q0 0 16 0" fill="#153f33"/>
+<text x="32" y="42" class="head" style="fill:white">Football performance</text>
+<text x="968" y="41" text-anchor="end" class="label" style="fill:#c4e76b">31 JAN – 08 JUN 2025</text>
+<g class="num">
+<text x="32" y="119" class="num">173,317</text><text x="282" y="119" class="num">27,899</text><text x="518" y="119" class="num">6,818</text><text x="760" y="119" class="num">35,545</text>
+</g>
+<text x="32" y="146">Appearances</text><text x="282" y="146">Players</text><text x="518" y="146">Matches</text><text x="760" y="146">Test predictions</text>
+<rect x="20" y="174" width="470" height="234" rx="12" fill="white"/>
+<rect x="510" y="174" width="470" height="234" rx="12" fill="white"/>
+<text x="42" y="211" class="head">Average rating by result</text>
+<text x="42" y="238" class="small">All appearances · rating points</text>
+<text x="42" y="283">Win</text><text x="42" y="328">Draw</text><text x="42" y="373">Loss</text>
+<rect x="120" y="266" width="287.2" height="20" rx="4" fill="#248458"/>
+<rect x="120" y="311" width="272" height="20" rx="4" fill="#e5a13a"/>
+<rect x="120" y="356" width="255.2" height="20" rx="4" fill="#cc5757"/>
+<text x="420" y="283">7.18</text><text x="405" y="328">6.80</text><text x="388" y="373">6.38</text>
+<text x="532" y="211" class="head">Mean absolute error by role</text>
+<text x="532" y="238" class="small">Initial model · test appearances · lower is better</text>
+<text x="532" y="283">Goalkeepers</text><text x="532" y="328">Outfield</text><text x="532" y="373">Overall</text>
+<rect x="656" y="266" width="235.6" height="20" rx="4" fill="#2878b5"/>
+<rect x="656" y="311" width="70.3" height="20" rx="4" fill="#2878b5"/>
+<rect x="656" y="356" width="82.1" height="20" rx="4" fill="#214f3b"/>
+<text x="901" y="283">0.620</text><text x="737" y="328">0.185</text><text x="749" y="373">0.216</text>
+</svg>
