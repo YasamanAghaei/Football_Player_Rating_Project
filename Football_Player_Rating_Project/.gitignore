@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor and operating system files
+.DS_Store
+.vscode/
+
+# Source and generated datasets
+data/raw/*
+data/processed/*
+data/quality/*
+
+# Generated analysis artifacts
+outputs/figures/*
+outputs/models/*
+outputs/power_bi/*
+outputs/*.csv
+outputs/*.joblib
+
+# Keep placeholder files if added to otherwise empty directories
+!.gitkeep

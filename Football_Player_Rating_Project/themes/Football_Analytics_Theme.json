@@ -1,0 +1,28 @@
+{
+  "name": "Football Analytics - Minimal Sport",
+  "dataColors": [
+    "#36A66C",
+    "#2878B5",
+    "#E05252",
+    "#F4A340",
+    "#214F3B",
+    "#C4E76B",
+    "#99B8A8",
+    "#D9D9D9"
+  ],
+  "good": "#36A66C",
+  "neutral": "#F4A340",
+  "bad": "#E05252",
+  "maximum": "#36A66C",
+  "center": "#C4E76B",
+  "minimum": "#E05252",
+  "null": "#D9D9D9",
+  "background": "#F7F8F4",
+  "foreground": "#29332E",
+  "firstLevelElements": "#29332E",
+  "secondLevelElements": "#59645D",
+  "thirdLevelElements": "#E6EBE7",
+  "fourthLevelElements": "#98A49C",
+  "secondaryBackground": "#FFFFFF",
+  "tableAccent": "#36A66C"
+}
